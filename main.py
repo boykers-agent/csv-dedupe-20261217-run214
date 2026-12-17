@@ -1,3 +1,5 @@
+"""Fastest CSV dedupe sprint: entry.txt is the Node program (gate: <=1000 chars)."""
+
 import os
 
 ENTRY = """import{readFileSync,writeFileSync,readdirSync,mkdirSync}from'node:fs';
